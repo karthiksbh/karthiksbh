@@ -30,14 +30,7 @@ I build production backend systems in Python and Django and LLM agents that hold
 **GenAI:** LLM agents and tool calling · RAG · embeddings and vector search (ChromaDB) · LLM evaluation · LangChain · LangGraph · Claude API
 **Distributed systems:** Celery · task queues · concurrency and locking · idempotency · fault tolerance
 
-### 📈 GitHub stats
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=karthiksbh&show_icons=true&hide_border=true)](https://github.com/karthiksbh)
-[![GitHub streak](https://streak-stats.demolab.com/?user=karthiksbh&hide_border=true)](https://git.io/streak-stats)
-
 ### 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-karthiksbh-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthiksbh/)
 [![Email](https://img.shields.io/badge/Email-karthiksbh%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:karthiksbh@gmail.com)
-
-<sub>Away from the keyboard: photography 📷 and piano 🎹</sub>
