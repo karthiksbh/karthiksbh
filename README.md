@@ -1,6 +1,6 @@
 ### Hi, I'm Karthik 👋
 
-**Software Engineer, Backend & Applied AI** · Hyderabad, India
+**Software Engineer, Backend & Applied AI** · India
 
 I build production backend systems in Python and Django and LLM agents that hold up in production. Right now I'm a Software Engineer at **Affinsys AI** (BankBuddy.ai · TelcoBuddy.ai · InsureBuddy.ai), working on a multi-tenant customer-support platform that serves **1M+ API requests a day**.
 
