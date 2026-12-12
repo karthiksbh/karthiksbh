@@ -27,8 +27,13 @@ I build production backend systems in Python and Django and LLM agents that hold
 
 [![Tech stack](https://skillicons.dev/icons?i=python,java,django,fastapi,postgres,redis,docker,kubernetes,githubactions,aws,linux,git)](https://skillicons.dev)
 
-**GenAI:** LLM agents and tool calling · RAG · embeddings and vector search (ChromaDB) · LLM evaluation · LangChain · LangGraph · Claude API
+**GenAI:** LLM agents and tool calling · RAG · embeddings and vector search (ChromaDB) · LLM evaluation · LangChain · LangGraph · Claude API <br>
 **Distributed systems:** Celery · task queues · concurrency and locking · idempotency · fault tolerance
+
+### 📜 Certifications
+
+- [Google AI Professional Certificate](https://coursera.org/share/af5dd0aa983b8c0af555933d73d40689), Google (Oct 2026)
+- [Google AI Essentials](https://coursera.org/share/8787ba726a2a7d1e29c4dc52e10fb601), Google (Sep 2026)
 
 ### 📫 Connect
 
