@@ -11,11 +11,12 @@ I build production backend systems in Python and Django and LLM agents that hold
 
 ### 🚀 Projects
 
-**[PGQueue](https://github.com/karthiksbh/pgqueue)**: a durable background-job queue for Django that needs only Postgres, not Redis
-- Workers claim jobs concurrently with `SELECT … FOR UPDATE SKIP LOCKED`. Tested with 16 workers on 1,000 jobs, each job was claimed exactly once.
-- Heartbeat leases and fencing tokens: workers killed with `kill -9` mid-run gave 0 lost jobs and 0 duplicate side effects.
-- Jobs are enqueued in the same transaction as your data, and workers are woken by `LISTEN/NOTIFY` instead of polling. Includes retries with exponential backoff and a dead-letter state.
-- `Python` `Django` `PostgreSQL` `Docker` `pytest`
+**[PGQueue](https://github.com/karthiksbh/pgqueue)**: a durable background-job queue and Django Tasks backend that needs only Postgres, not Redis
+- `SKIP LOCKED` claiming, leases kept alive by heartbeats, fencing tokens, `LISTEN/NOTIFY` wake-ups, enqueueing in the same transaction as your data, retries with backoff, and cron schedules.
+- **Chaos-tested:** 100k jobs with 237 random `kill -9`s and SIGSTOP freezes gave **0 lost and 0 double-claimed jobs**. Fencing rejected all 45 stale writes from frozen workers.
+- The chaos test found a claim query that defeated the index: **641 ms → 0.9 ms** at 100k queued jobs, now covered by a regression test.
+- **Benchmarked against Celery + Redis:** Celery has ~1.5× the raw throughput, but PGQueue re-runs a crashed worker's jobs in **6–31 s vs 2+ min**.
+- `Python` `Django` `PostgreSQL` `Docker` `pytest` `GitHub Actions`
 
 **[DayPilot](https://github.com/karthiksbh/daypilot)**: an open-source AI assistant on Telegram that works with Google Calendar and Gmail
 - An agent framework with 11 typed tools in risk tiers. Calendar edits and emails run only after you approve them.
@@ -34,7 +35,7 @@ I build production backend systems in Python and Django and LLM agents that hold
 [![Tech stack](https://skillicons.dev/icons?i=python,java,django,fastapi,postgres,redis,docker,kubernetes,githubactions,aws,linux,git)](https://skillicons.dev)
 
 **GenAI:** LLM agents and tool calling · RAG · embeddings and vector search (ChromaDB) · LLM evaluation · LangChain · LangGraph · Claude API <br>
-**Distributed systems:** Celery · task queues · concurrency and locking · idempotency · fault tolerance
+**Distributed systems:** Celery · task queues · concurrency and locking · idempotency · fault tolerance · chaos testing · benchmarking
 
 ### 📜 Certifications
 
