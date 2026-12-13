@@ -11,6 +11,12 @@ I build production backend systems in Python and Django and LLM agents that hold
 
 ### 🚀 Projects
 
+**[PGQueue](https://github.com/karthiksbh/pgqueue)**: a durable background-job queue for Django that needs only Postgres, not Redis
+- Workers claim jobs concurrently with `SELECT … FOR UPDATE SKIP LOCKED`. Tested with 16 workers on 1,000 jobs, each job was claimed exactly once.
+- Heartbeat leases and fencing tokens: workers killed with `kill -9` mid-run gave 0 lost jobs and 0 duplicate side effects.
+- Jobs are enqueued in the same transaction as your data, and workers are woken by `LISTEN/NOTIFY` instead of polling. Includes retries with exponential backoff and a dead-letter state.
+- `Python` `Django` `PostgreSQL` `Docker` `pytest`
+
 **[DayPilot](https://github.com/karthiksbh/daypilot)**: an open-source AI assistant on Telegram that works with Google Calendar and Gmail
 - An agent framework with 11 typed tools in risk tiers. Calendar edits and emails run only after you approve them.
 - Crash-safe: every step is checkpointed in Postgres and tool calls are idempotent. A chaos test with random worker kills over 80 runs gave 0 duplicate or lost actions.
